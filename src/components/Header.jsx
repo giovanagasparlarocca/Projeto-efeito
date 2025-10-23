@@ -8,7 +8,7 @@ const Header = () => {
   }
   return (
     <header>
-      <img src={} alt="logo" className={styles.logo}/>
+      <img src={imagem} alt="logo" className={styles.logo}/>
       <nav>
         <a href='#'>Home</a>
         <a href='#'>Sobre</a>

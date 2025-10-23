@@ -1,5 +1,5 @@
 import styles from '../css/Header.module.css'
-import imagem from '../assets/img/imagem.jpg'
+import Imagem from '../assets/img/Imagem.jpg'
 
 const Header = () => {
   // Função trocar cor 
@@ -8,7 +8,7 @@ const Header = () => {
   }
   return (
     <header>
-      <img src={imagem} alt="logo" className={styles.logo}/>
+      <img src={Imagem} alt="logo" className={styles.logo}/>
       <nav>
         <a href='#'>Home</a>
         <a href='#'>Sobre</a>
@@ -18,19 +18,19 @@ const Header = () => {
         <input
         type="buttom"
         className={`${styles.cor} ${styles.cor1}`}
-        onClick={()=> trocarCor("#fff")}
+        onClick={()=> trocarCor("#fda8d0")}
         />
 
          <input
         type="buttom"
         className={`${styles.cor} ${styles.cor2}`}
-        onClick={()=> trocarCor("#fff")}
+        onClick={()=> trocarCor("#ee62c4")}
         />
 
          <input
         type="buttom"
         className={`${styles.cor} ${styles.cor3}`}
-        onClick={()=> trocarCor("#fff")}
+        onClick={()=> trocarCor("#f03cb4")}
         />
 
       </div>
